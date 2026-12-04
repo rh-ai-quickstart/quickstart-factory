@@ -52,9 +52,13 @@ flowchart TB
 
 **Maintenance (any time):** `rh-qs-bump-versions` — dependency and chart version updates.
 
+## RHDP onboarding for existing quickstarts
+
+Use [rh-qs-rhdp-onboard](../core/skills/rh-qs-rhdp-onboard/SKILL.md) with the quickstart name or repository URL. The skill designs a learner walkthrough, packages it for Shared FSC, and prepares a two-seat Showroom pilot. It hands off workflows that require Dedicated FSC. Start the skill directly for an existing quickstart.
+
 # Flow
 
-When using the skills please start with the `rh-qs-discovery` and the skills will lead you to the next step in the process.
+Start a new quickstart with `rh-qs-discovery`. Each stage hands off to the next skill in the greenfield pipeline.
 Some steps like 1–3 need to be done in order because the data needs to be in place before the next skill runs.
 
 **Documentation comes after deploy verification** — do not run `rh-qs-document` until `rh-qs-verify-deploy` passes.
