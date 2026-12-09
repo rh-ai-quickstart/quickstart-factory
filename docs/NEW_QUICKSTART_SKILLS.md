@@ -66,10 +66,14 @@ on-cluster install. Decide its fate after implement has had a real run.
 
 **Maintenance (any time):** `rh-qs-bump-versions` — dependency and chart version updates.
 
+## RHDP onboarding for existing quickstarts
+
+Use [rh-qs-rhdp-onboard](../core/skills/rh-qs-rhdp-onboard/SKILL.md) with the quickstart name or repository URL. The skill designs a learner walkthrough, packages it for Shared FSC, and prepares a two-seat Showroom pilot. It hands off workflows that require Dedicated FSC. Start the skill directly for an existing quickstart.
+
 # Flow
 
-When using the skills please start with the `rh-qs-discovery` and the skills will lead you to the next step in the process.
-Some steps like 1–3 need to be done in order because the data needs to be in place before the next skill runs. `rh-qs-implement` additionally requires the quickstart repo to already be cloned into `.rhoai-qs/<slug>/`.
+Start a new quickstart with `rh-qs-discovery`. Each stage hands off to the next skill in the greenfield pipeline.
+Run stages 1–3 in order. Before starting `rh-qs-implement`, clone the quickstart repository into `.rhoai-qs/<slug>/`.
 
 **Documentation comes after deploy verification** — do not run `rh-qs-document` until `rh-qs-verify-deploy` passes.
 
