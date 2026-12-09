@@ -1,6 +1,6 @@
 # Blog Post Examples
 
-These are real published posts and READMEs that represent the tone, structure, and business perspective we want in our blog drafts. Before drafting a blog post, fetch each example below using WebFetch and study how they approach the topic. Use them as stylistic guides — match their narrative depth and enterprise perspective, not just the template structure.
+Before drafting, open these published posts and READMEs. Study their narrative depth and enterprise perspective.
 
 When analyzing each example, pay attention to:
 - How the business problem is introduced before any technical detail
@@ -15,7 +15,7 @@ When analyzing each example, pay attention to:
 
 End-to-end blog post about building agentic AI for stock analysis on OpenShift, using LangGraph, AWS Bedrock RAG, and TrustyAI. Demonstrates how a fintech team moves from POCs to production-grade AI agents across a hybrid multi-cloud environment.
 
-- **URL:** https://raw.githubusercontent.com/luis5tb/luis5tb.github.io/main/_posts/2025-03-26-stock-ai-agents.md
+- **URL:** https://luis5tb.github.io/ai/2025/03/26/stock-ai-agents.html
 - **Type:** Full blog post (published)
 - **Learn from:**
   - Business-first framing: opens with enterprise AI transition narrative, not technology
@@ -29,7 +29,7 @@ End-to-end blog post about building agentic AI for stock analysis on OpenShift, 
 
 Platform README for building conversational AI virtual agents on OpenShift AI. Covers agent management, knowledge base integration via RAG, MCP tool ecosystem, and guardrails — with both local dev and cluster deployment paths.
 
-- **URL:** https://raw.githubusercontent.com/rh-ai-quickstart/ai-virtual-agent/refs/heads/dev/README.md
+- **URL:** https://github.com/rh-ai-quickstart/ai-virtual-agent#readme
 - **Type:** Quickstart README (technical)
 - **Learn from:**
   - Clean progressive disclosure: one-line summary → features → architecture → deploy → advanced
