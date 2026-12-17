@@ -14,6 +14,10 @@ Implement the requested PR and release workflow portion of an `rh-qs-test-suite`
 - `{repo_root}`: quickstart repository root
 - `{spec_path}`: `.qs-factory/pipeline/test-suite-spec-refined.yaml`
 
+## Path Scope
+
+The process working directory may be the Factory repository. Resolve `{repo_root}` to an absolute path before inspecting or changing quickstart files. Anchor every quickstart path, command, and verification to `{repo_root}`; never read or write `.github/`, `Makefile`, `.qs-factory/`, or other quickstart paths relative to the process working directory. Every changed path must resolve inside `{repo_root}`.
+
 Read the refined spec first. Inspect the quickstart's Makefile, dependency manifests, current workflows, architecture testing strategy, and relevant references under `references/`. Use `references/workflow-skeletons.md`, `references/workflow-catalog.md`, and `references/makefile-ci-contract.md` as needed.
 
 ### Implement
@@ -37,6 +41,7 @@ If implementation evidence contradicts the refined spec or a required target is 
 - Every local `uses: ./...` path exists, including action companion scripts.
 - PR workflows do not reference repository secrets or variables.
 - Changed paths are within the files listed in the refined spec.
+- Every changed path resolves inside `{repo_root}`.
 
 ## Output
 

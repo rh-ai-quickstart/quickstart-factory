@@ -62,6 +62,8 @@ Invoke `subagents/spec-validator-prompt.md` with the spec and repository root. F
 
 Invoke `subagents/ci-workflows-prompt.md` with `repo_root` and the refined `spec_path` for the requested PR, Kind, branch-policy, or release workflows. Use `subagents/build-and-push-prompt.md` with `repo_root`, `spec_path`, and `invocation_mode` for image publishing. Use `subagents/nightly-tests-prompt.md` with the resolved `slug`, `repo_root`, `spec_path`, and `invocation_mode` for nightly testing. Preserve existing target names and make only targets included in the refined spec.
 
+For every generator, resolve `repo_root` to the quickstart repository and use it as the base for all quickstart reads, writes, commands, and verification. The Factory working directory is not the quickstart root; never apply quickstart-relative paths there.
+
 When a request includes more than one generator, run them sequentially where they may copy or update shared files, and give each the same refined spec. Do not add workflows omitted from the spec.
 
 ### Phase 4: Post-validate and record
