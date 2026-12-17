@@ -64,7 +64,7 @@ for skill in "${changed_skills[@]}"; do
   # Factory skills use the canonical flat layout, subagents/, and extra
   # frontmatter fields defined by docs/foundation/skill-directory-structure.md.
   skill-validator check --strict --allow-extra-frontmatter --allow-flat-layouts \
-    --allow-dirs=subagents --emit-annotations -o markdown "${SKILLS_DIR}/$skill/" \
+    --allow-dirs=subagents,runners --emit-annotations -o markdown "${SKILLS_DIR}/$skill/" \
     | tee >(grep -v '^::' >> "${GITHUB_STEP_SUMMARY:-/dev/null}") || FAILED=1
 done
 
